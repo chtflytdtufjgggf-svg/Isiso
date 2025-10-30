@@ -1,0 +1,5 @@
+{
+  "name": "Daily Recipe Generator",
+  "description": "An application that uses AI to generate a unique recipe of the day in either English or Arabic, complete with ingredients and step-by-step instructions.",
+  "requestFramePermissions": []
+}
